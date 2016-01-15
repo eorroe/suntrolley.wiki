@@ -89,8 +89,12 @@
 ## Map
 
 * /map
+* Will use Leaflet JS to make a map with OSM layer and maybe a 2nd Google Maps layer.
+* Trolley location data will come from the API
+* Routes will be displayed using the route shapes in https://github.com/qtrandev/suntrolleygtfs/blob/master/shapes.txt
 
 ## Docs
 
 * /docs
+* Simple documentation on how to use the API
 
