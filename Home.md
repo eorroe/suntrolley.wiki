@@ -9,6 +9,7 @@
 * Route
 * Route Name (future)
 * Points
+* Bus ID (future)
 * Direction (future)
 
 ### JSON Sample
