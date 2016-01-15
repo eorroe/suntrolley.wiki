@@ -11,6 +11,7 @@
 * Points
 * Bus ID (future)
 * Direction (future)
+* GeoJSON formate (consider for future)
 
 ### JSON Sample
 ```
