@@ -7,9 +7,9 @@
 ### JSON
 
 * Route
-* Route Name
+* Route Name (future)
 * Points
-* Direction
+* Direction (future)
 
 ### JSON Sample
 ```
