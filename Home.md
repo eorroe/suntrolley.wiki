@@ -93,9 +93,9 @@
 * Trolley location data will come from the API
 * Routes will be displayed using the route shapes in https://github.com/qtrandev/suntrolleygtfs/blob/master/shapes.txt
 
-### Desing
+### Design
 
-* Add ideas for design here
+* Add ideas for design here, paste pictures if you'd like
 
 #### Icons
 * We'll need open source icons for the map - trolley/bus icons with 4 directions (N,S,E,W) and water trolley icons also.
