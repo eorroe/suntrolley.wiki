@@ -98,3 +98,6 @@
 * /docs
 * Simple documentation on how to use the API
 
+## Feature Requests
+
+* Add any feature requests here
