@@ -2,8 +2,13 @@
 
 ## API
 
+* /api
+
 ## Map
+
+* /map
 
 ## Docs
 
+* /docs
 
