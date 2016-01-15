@@ -110,3 +110,7 @@
 ## Feature Requests
 
 * Add any feature requests here
+
+## Links
+
+* GeoJSON converter: https://www.npmjs.com/package/geojson
