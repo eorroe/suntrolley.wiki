@@ -4,6 +4,13 @@
 
 * /api
 
+### JSON
+
+* Route
+* Route Name
+* Points
+* Direction
+
 ## Map
 
 * /map
