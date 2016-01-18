@@ -2,7 +2,7 @@
 
 ## API
 
-* /api
+* [/api](http://suntrolley.herokuapp.com/map)
 
 ### JSON
 
@@ -90,7 +90,7 @@
 ```
 ## Map
 
-* /map
+* [/map](http://suntrolley.herokuapp.com/map)
 * Will use Leaflet JS to make a map with OSM layer and maybe a 2nd Google Maps layer.
 * Trolley location data will come from the API
 * Routes will be displayed using the route shapes in https://github.com/qtrandev/suntrolleygtfs/blob/master/shapes.txt
