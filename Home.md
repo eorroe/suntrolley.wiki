@@ -104,7 +104,7 @@
 
 ## Docs
 
-* /docs
+* [/docs](http://suntrolley.herokuapp.com/docs)
 * Simple documentation on how to use the API
 
 ## Feature Requests
