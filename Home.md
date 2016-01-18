@@ -1,5 +1,9 @@
 # Sun Trolley
 
+http://suntrolley.herokuapp.com/api  
+http://suntrolley.herokuapp.com/map  
+http://suntrolley.herokuapp.com/docs  
+
 ## API
 
 * [/api](http://suntrolley.herokuapp.com/map)
