@@ -6,7 +6,7 @@ http://suntrolley.herokuapp.com/docs
 
 ## API
 
-* [/api](http://suntrolley.herokuapp.com/map)
+* [/api](http://suntrolley.herokuapp.com/api)
 
 ### JSON
 
